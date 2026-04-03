@@ -1,0 +1,18 @@
+{
+    "users": [
+        {
+            "name": "Ahmed Ali",
+            "age": 4,
+            "gender": "male",
+            "role": "student",
+            "mac": "XX:XX:XX:XX:XX:XX"
+        },
+        {
+            "name": "Sara Mohamed",
+            "age": 30,
+            "gender": "female",
+            "role": "teacher",
+            "mac": "XX:XX:XX:XX:XX:XX "
+        }
+    ]
+}
