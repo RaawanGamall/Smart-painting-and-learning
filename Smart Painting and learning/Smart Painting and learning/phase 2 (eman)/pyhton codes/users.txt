@@ -1,0 +1,4 @@
+name,age,gender,role,mac
+Ali,4,Male,Student, 04:B1:A1:DC:B7:48 
+Sara,30,Female,Teacher, F4:B6:2D:2E:9C:5D 
+Adel,25,Male,Teacher,  F4:B6:2D:30:45:AF
